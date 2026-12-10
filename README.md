@@ -76,13 +76,13 @@ Learning in public, with receipts. Dates are in `YYYY/MM/DD`; `0000/00/00` means
 ### 🏅 Verified Credly Badges
 
 <p align="center">
-  <a href="https://www.credly.com/badges/a5f046a4-fc3f-4c84-acee-d28477f88cba/public_url" target="_blank" title="Databases and SQL for Data Science"><img src="https://images.credly.com/images/f2573aac-d21c-483d-acda-afaa366b4f51/image.png" alt="Databases and SQL for Data Science" width="105" /></a>
-  <a href="https://www.credly.com/badges/44cf54bd-8923-40d4-8cfc-fd245a01e590/public_url" target="_blank" title="Data Analytics Essentials"><img src="https://images.credly.com/images/1fdfeaeb-e61c-4450-bdfe-a07bd4e715df/image.png" alt="Data Analytics Essentials" width="105" /></a>
-  <a href="https://www.credly.com/badges/2ce2949f-4461-4976-92c1-1291e55ee2fc/public_url" target="_blank" title="Getting Started with Data"><img src="https://images.credly.com/images/9a6e098a-618a-4e5a-8e8e-364a66b2f3de/Getting_20Started_20With_20Data_20Badge.png" alt="Getting Started with Data" width="105" /></a>
-  <a href="https://www.credly.com/badges/84bfe2fa-03e1-4291-a455-6854a9162de3/public_url" target="_blank" title="Generative AI Essentials: Using LLMs to Work with Data"><img src="https://images.credly.com/images/f3f8fc51-e8e4-4b1e-b9a9-44100cf3c465/Generative_20AI_20Essentials_20Using_20LLMs_20to_20Work_20with_20Data.png" alt="Generative AI Essentials: Using LLMs to Work with Data" width="105" /></a>
-  <a href="https://www.credly.com/badges/0fa01bd8-f972-4cf6-a7f5-063b017a7748/public_url" target="_blank" title="Make Agentic AI Work for You"><img src="https://images.credly.com/images/124daa9f-13ce-43be-b3fd-aa45e3924245/Make_20Agentic_20AI_20Work_20for_20You.png" alt="Make Agentic AI Work for You" width="105" /></a>
-  <a href="https://www.credly.com/badges/a4dbc43d-2f2b-460d-bc03-818c09365919/public_url" target="_blank" title="Data Fundamentals"><img src="https://images.credly.com/images/edaf0f19-2df0-4759-8871-7b1b44687f53/image.png" alt="Data Fundamentals" width="105" /></a>
-  <a href="https://www.credly.com/badges/5f48935e-161c-4419-920e-652512a9afe5/public_url" target="_blank" title="Enterprise Data Science in Practice"><img src="https://images.credly.com/images/a29cb8e9-a04f-4a0b-a267-5cbce51a7f84/image.png" alt="Enterprise Data Science in Practice" width="105" /></a>
+  <a href="https://www.credly.com/badges/a5f046a4-fc3f-4c84-acee-d28477f88cba/public_url" target="_blank" title="Databases and SQL for Data Science"><img src="assets/badges/badge-1-sql.png" alt="Databases and SQL for Data Science" width="105" /></a>
+  <a href="https://www.credly.com/badges/44cf54bd-8923-40d4-8cfc-fd245a01e590/public_url" target="_blank" title="Data Analytics Essentials"><img src="assets/badges/badge-2-cisco-da.png" alt="Data Analytics Essentials" width="105" /></a>
+  <a href="https://www.credly.com/badges/2ce2949f-4461-4976-92c1-1291e55ee2fc/public_url" target="_blank" title="Getting Started with Data"><img src="assets/badges/badge-3-getting-started.png" alt="Getting Started with Data" width="105" /></a>
+  <a href="https://www.credly.com/badges/84bfe2fa-03e1-4291-a455-6854a9162de3/public_url" target="_blank" title="Generative AI Essentials: Using LLMs to Work with Data"><img src="assets/badges/badge-4-genai.png" alt="Generative AI Essentials: Using LLMs to Work with Data" width="105" /></a>
+  <a href="https://www.credly.com/badges/0fa01bd8-f972-4cf6-a7f5-063b017a7748/public_url" target="_blank" title="Make Agentic AI Work for You"><img src="assets/badges/badge-5-agentic-ai.png" alt="Make Agentic AI Work for You" width="105" /></a>
+  <a href="https://www.credly.com/badges/a4dbc43d-2f2b-460d-bc03-818c09365919/public_url" target="_blank" title="Data Fundamentals"><img src="assets/badges/badge-6-data-fundamentals.png" alt="Data Fundamentals" width="105" /></a>
+  <a href="https://www.credly.com/badges/5f48935e-161c-4419-920e-652512a9afe5/public_url" target="_blank" title="Enterprise Data Science in Practice"><img src="assets/badges/badge-7-enterprise-ds.png" alt="Enterprise Data Science in Practice" width="105" /></a>
 </p>
 
 <details>
