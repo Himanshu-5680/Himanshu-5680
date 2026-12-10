@@ -114,7 +114,7 @@ Learning in public, with receipts. Dates are in `YYYY/MM/DD`; `0000/00/00` means
 
 | **Course** | **Offered By** | **Completion Date** | **Certificate ID** |
 |:-----------|:--------------:|:-------------------:|:------------------:|
-| [Databases and SQL for Data Science with Python](https://www.coursera.org/learn/sql-data-science) | IBM | 0000/00/00 | - |
+| [Databases and SQL for Data Science with Python](https://www.coursera.org/learn/sql-data-science) | IBM | 2026/12/04 | [BFFXJZX8ND30](https://coursera.org/verify/BFFXJZX8ND30) |
 | [Visual Analytics with Tableau](https://www.coursera.org/learn/dataviz-visual-analytics) | University of California, Davis | 0000/00/00 | - |
 
 </details>
@@ -387,7 +387,7 @@ Python is my daily driver for cleaning, exploring, testing and explaining data.
 If Python is the workshop, SQL is the warehouse where the data lives.
 
 - [x] Data Analytics Essentials (Cisco Networking Academy)
-- [ ] Databases and SQL for Data Science with Python (IBM / Coursera, in progress)
+- [x] Databases and SQL for Data Science with Python (IBM / Coursera)
 
 **Comfortable with:** relational database fundamentals, schemas and tables, `SELECT`, `WHERE`, `ORDER BY`, `GROUP BY`, `HAVING`, aggregation, and joining tables (`INNER JOIN`, `LEFT JOIN`, and friends).
 
