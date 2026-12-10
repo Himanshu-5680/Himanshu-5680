@@ -166,6 +166,99 @@ Courses teach concepts. Job simulations make you *do the job*. These two put me 
 
 ## 🗂️ Project Matters
 
+### Core Skill Projects (Auto-Synced)
+
+<!-- AUTO-PROJECTS:START -->
+| Project | Stack | About | Updated |
+|:--------|:-----:|:------|:-------:|
+| [**my-MYSQL-notes**](https://github.com/Himanshu-5680/my-MYSQL-notes) | `Jupyter Notebook` | Comprehensive, quick revision SQL notes for Data Analysts and Data Scientists based on Coursera's curriculum | 2026-11-26 |
+| [**MySQL_PROJECT-Indian_startup_funding**](https://github.com/Himanshu-5680/MySQL_PROJECT-Indian_startup_funding) | `Data` | End-to-End MySQL Data Cleaning, Relational Database Design & Analytics on Indian Startup Funding Dataset. [Status: Paused at Phase 3.2 for Core SQL Revision] | 2026-11-14 |
+| [**queryopsy-0**](https://github.com/Himanshu-5680/queryopsy-0) · [Live](https://himanshu-5680.github.io/queryopsy-0/) | `Python` | Zero-server SQL forensics and industry case simulator. Python + SQLite in WebAssembly, offline web app and Android APK. | 2026-11-14 |
+| [**sql-industry-case-studies**](https://github.com/Himanshu-5680/sql-industry-case-studies) | `Data` | Real-world business scenarios and data operations implemented in MySQL | 2026-11-03 |
+| [**python-essentials-01**](https://github.com/Himanshu-5680/python-essentials-01) | `Jupyter Notebook` | Python fundamentals in Jupyter notebooks: syntax, data structures, functions, OOP and practice problems. | 2026-09-30 |
+
+<details>
+<summary><b>my-MYSQL-notes</b> — Comprehensive, quick revision SQL notes for Data Analysts and Data Scientists based on Cou</summary>
+
+**About:** Comprehensive, quick revision SQL notes for Data Analysts and Data Scientists based on Coursera's curriculum
+
+**Tags:** `coursera` · `data-analytics` · `data-science` · `interview-preparation` · `learning-notes` · `mysql`
+
+**Inside this repo:**
+- *A structured compilation of SQL concepts optimized for quick revision and interview prep.* 🚀
+- > 📥 **Download:** [Get the PDF version of these notes here](https://github.com/Himanshu-5680/my-MYSQL-notes/blob/main/Raw_Notes-%26-PDF/SQL-for-Data-Science-Coursera-Cheatsheet.pdf.pdf?raw=true)
+- > 📥 **Download:** [New release](https://github.com/Himanshu-5680/SQL-for-Data-Science-Cheatsheet/releases/latest)
+- 📑 Table of Contents
+
+[View Repository](https://github.com/Himanshu-5680/my-MYSQL-notes)
+
+</details>
+<details>
+<summary><b>MySQL_PROJECT-Indian_startup_funding</b> — End-to-End MySQL Data Cleaning, Relational Database Design & Analytics on Indian Startup F</summary>
+
+**About:** End-to-End MySQL Data Cleaning, Relational Database Design & Analytics on Indian Startup Funding Dataset. [Status: Paused at Phase 3.2 for Core SQL Revision]
+
+**Tags:** `data-cleaning` · `database-design` · `ddl-dml-operations` · `indian-startup-funding-dataset` · `indian-startups-kaggle-dataset` · `mysql`
+
+**Inside this repo:**
+- > **Current Checkpoint:** `Phase 3 Completed — Starting Phase 4 (EDA)`
+- > **Current State:** **Active & Back on Track 🚀**
+- > **Resumed On:** **December 10, 2026** | **Phase 4 Kickoff:** **December 11, 2026**
+- After briefly pausing at Task 3.2 to strengthen my core SQL fundamentals (`UPDATE`, string functions, `CAST`/`STR_TO_DATE`, and `FOREIGN KEY` behavior), I **resumed the project on December 10, 2026** and successfully com...
+
+[View Repository](https://github.com/Himanshu-5680/MySQL_PROJECT-Indian_startup_funding)
+
+</details>
+<details>
+<summary><b>queryopsy-0</b> — Zero-server SQL forensics and industry case simulator. Python + SQLite in WebAssembly, off</summary>
+
+**About:** Zero-server SQL forensics and industry case simulator. Python + SQLite in WebAssembly, offline web app and Android APK.
+
+**Tags:** `android` · `data-analysis` · `detective-game` · `education` · `forensics` · `india`
+
+**Inside this repo:**
+- **Zero-server SQL forensics & industry case simulator.**
+- Audit funding rounds, delivery fleets, shelves, UPI payments and payroll, using real SQL that runs on your own device.
+- [](https://github.com/Himanshu-5680/queryopsy/actions/workflows/ci.yml)
+- [](https://github.com/Himanshu-5680/queryopsy/actions/workflows/pages.yml)
+
+[View Repository](https://github.com/Himanshu-5680/queryopsy-0) · [Live](https://himanshu-5680.github.io/queryopsy-0/)
+
+</details>
+<details>
+<summary><b>sql-industry-case-studies</b> — Real-world business scenarios and data operations implemented in MySQL</summary>
+
+**About:** Real-world business scenarios and data operations implemented in MySQL
+
+**Tags:** `case-studies` · `data-analytics` · `database-design` · `mysql` · `sql`
+
+**Inside this repo:**
+- > **From Raw Schemas to Relational Integrity & Production Business Logic.**
+- > Welcome to my practical SQL playbook! This repository simulates real-world **Data Analytics & Database Engineering** lifecycles across E-Commerce, HR Tech, and FinTech domains.
+- Every industry case study in this repository follows a strict, modular production workflow:
+- 1. **`01_schema_and_seed.sql`** — Database initialization, data-type optimization (`VARCHAR` vs `CHAR`, `DECIMAL`, `BIGINT`), and bulk data ingestion.
+
+[View Repository](https://github.com/Himanshu-5680/sql-industry-case-studies)
+
+</details>
+<details>
+<summary><b>python-essentials-01</b> — Python fundamentals in Jupyter notebooks: syntax, data structures, functions, OOP and prac</summary>
+
+**About:** Python fundamentals in Jupyter notebooks: syntax, data structures, functions, OOP and practice problems.
+
+**Tags:** `dsa-practice` · `jupyter-notebook` · `learning-python` · `python` · `pythonbasics`
+
+[View Repository](https://github.com/Himanshu-5680/python-essentials-01)
+
+</details>
+<!-- AUTO-PROJECTS:END -->
+
+<details>
+<summary><b>Vibe-Coding Builds (4 Deployed Apps - click to expand)</b></summary>
+
+<br>
+
+
 Four projects, four different businesses, one recurring question: **"So what should someone actually do about this?"**
 
 All four are **vibe-coding builds**. I act as the architect (business questions, data logic, what the dashboard must answer) and let AI handle the typing. Every one of them is deployed, so you can click and explore instead of cloning and praying.
