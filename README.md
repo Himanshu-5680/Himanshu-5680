@@ -361,6 +361,8 @@ The output isn't just charts: it ends with prioritised business recommendations 
 
 🔗 [**Live app**](https://project-supermarket-sales-dashboard.streamlit.app) · [Code](https://github.com/Himanshu-5680/vibe-coding-projects/tree/main/Supermarket-Sales-Dashboard-Vibe-Coding)
 
+</details>
+
 ---
 
 ## 💻 Coding & Data Matters
