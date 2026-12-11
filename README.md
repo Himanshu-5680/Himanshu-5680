@@ -37,12 +37,6 @@ I'm the person who opens a messy CSV and gets a little excited. Null values, wei
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshu-5680&layout=compact&theme=tokyonight&hide_border=true" height="195" />
 </div>
 
-<br>
-
-<div align="center">
-  <!-- GitHub Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Himanshu-5680&theme=tokyonight&hide_border=true" height="195" />
-</div>
 
 <br>
 
