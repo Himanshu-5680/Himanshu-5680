@@ -183,12 +183,27 @@ Courses teach concepts. Job simulations make you *do the job*. These two put me 
 <!-- AUTO-PROJECTS:START -->
 | Project | Stack | About | Updated |
 |:--------|:-----:|:------|:-------:|
+| [**India_AQI_SQL_Python_Project**](https://github.com/Himanshu-5680/India_AQI_SQL_Python_Project) | `Data` | End-to-End India Air Quality Index (2015-2020) Analytics & Database Engineering using MySQL 8.0, Python SQLite3, Views, Stored Procedures & ACID Transactions. | 2026-12-18 |
 | [**MySQL_PROJECT-Indian_startup_funding**](https://github.com/Himanshu-5680/MySQL_PROJECT-Indian_startup_funding) | `Python` | End-to-End MySQL Data Cleaning, Relational Database Design & Analytics on Indian Startup Funding Dataset. [Status: Paused at Phase 3.2 for Core SQL Revision] | 2026-12-16 |
 | [**my-MYSQL-notes**](https://github.com/Himanshu-5680/my-MYSQL-notes) | `Jupyter Notebook` | Comprehensive, quick revision SQL notes for Data Analysts and Data Scientists based on Coursera's curriculum | 2026-11-26 |
 | [**queryopsy-0**](https://github.com/Himanshu-5680/queryopsy-0) · [Live](https://himanshu-5680.github.io/queryopsy-0/) | `Python` | Zero-server SQL forensics and industry case simulator. Python + SQLite in WebAssembly, offline web app and Android APK. | 2026-11-14 |
 | [**sql-industry-case-studies**](https://github.com/Himanshu-5680/sql-industry-case-studies) | `Data` | Real-world business scenarios and data operations implemented in MySQL | 2026-11-03 |
 | [**python-essentials-01**](https://github.com/Himanshu-5680/python-essentials-01) | `Jupyter Notebook` | Python fundamentals in Jupyter notebooks: syntax, data structures, functions, OOP and practice problems. | 2026-09-30 |
 
+<details>
+<summary><b>India_AQI_SQL_Python_Project</b> — End-to-End India Air Quality Index (2015-2020) Analytics & Database Engineering using MySQ</summary>
+
+**About:** End-to-End India Air Quality Index (2015-2020) Analytics & Database Engineering using MySQL 8.0, Python SQLite3, Views, Stored Procedures & ACID Transactions.
+
+**Tags:** `data-analytics` · `database-engineering` · `india-aqi` · `jupyter-notebook` · `mysql` · `python`
+
+**Inside this repo:**
+- > **From Raw CPCB Sensor Logs (76 MB) to Production Database Engineering & Visual Storytelling.**
+- > An end-to-end Data Analytics & Database Engineering portfolio project analyzing Indian Air Quality Data (2015-2020) using a Dual-Track **MySQL 8.0 + Python SQLite3** workflow inside VS Code.
+
+[View Repository](https://github.com/Himanshu-5680/India_AQI_SQL_Python_Project)
+
+</details>
 <details>
 <summary><b>MySQL_PROJECT-Indian_startup_funding</b> — End-to-End MySQL Data Cleaning, Relational Database Design & Analytics on Indian Startup F</summary>
 
