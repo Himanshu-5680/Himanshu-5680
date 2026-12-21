@@ -227,6 +227,12 @@ Courses teach concepts. Job simulations make you *do the job*. These two put me 
 
 **Tags:** `coursera` · `data-analytics` · `data-science` · `interview-preparation` · `learning-notes` · `mysql`
 
+**Inside this repo:**
+- *A structured compilation of SQL concepts optimized for quick revision and interview prep.* 🚀
+- > 📥 **Download:** [Get the PDF version of these notes here](https://github.com/Himanshu-5680/my-MYSQL-notes/blob/main/Raw_Notes-%26-PDF/SQL-for-Data-Science-Coursera-Cheatsheet.pdf.pdf?raw=true)
+- > 📥 **Download:** [New release](https://github.com/Himanshu-5680/SQL-for-Data-Science-Cheatsheet/releases/latest)
+- 📑 Table of Contents
+
 [View Repository](https://github.com/Himanshu-5680/my-MYSQL-notes)
 
 </details>
