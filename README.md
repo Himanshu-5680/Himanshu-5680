@@ -216,6 +216,7 @@ Courses teach concepts. Job simulations make you *do the job*. These two put me 
 **Inside this repo:**
 - > **From Raw CPCB Sensor Logs (76 MB) to Production Database Engineering & Visual Storytelling.**
 - > An end-to-end Data Analytics & Database Engineering portfolio project analyzing Indian Air Quality Data (2015-2020) using a Dual-Track **MySQL 8.0 + Python SQLite3** workflow inside VS Code.
+- **Milestone Tracker:** 🟩🟩🟩⬜⬜⬜ **(3/6 Phases Unlocked)**
 
 [View Repository](https://github.com/Himanshu-5680/India_AQI_SQL_Python_Project)
 
